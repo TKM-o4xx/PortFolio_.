@@ -1,0 +1,13 @@
+{
+  "folders": [
+    {
+      "path": ".."
+    }
+  ],
+  "settings": {
+    "workbench.colorCustomizations": {},
+    "workbench.activityBar.iconClickBehavior": "toggle",
+    "workbench.colorTheme": "GitHub Light",
+    "liveServer.settings.multiRootWorkspaceName": "chapter4"
+  }
+}

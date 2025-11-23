@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+  </head>
+  <body>
+    <header class="header-text">
+      <h1>ToDoList</h1>
+      <small class="caption">With Dste Countdown</small>
+    </header>
+    <div class="Layout-contant">
+      <div class="Layout-page-contant">
+        <div class="titBlock">
+          <div class="icn">
+            <img src="Image/万年筆の無料アイコン素材.svg" alt="" />
+          </div>
+          <div class="sectTit">ToDo</div>
+        </div>
+        <div class="todo-app">
+          <div class="todo-header">
+            <div>やること</div>
+            <div>期限</div>
+            <div>残り日数</div>
+            <div>ステータス</div>
+          </div>
+          <div class="todo-form">
+            <input type="text" id="task" placeholder="やることを入力" />
+            <input type="date" class="deadline" />
+            <div class="remaining">
+              <span class="diff">--- 日</span>
+            </div>
+            <div class="status">
+              <span class="status-text" data-status="未着手">未着手</span>
+            </div>
+            <button id="addBtn">追加</button>
+          </div>
+          <div id="todo-list"></div>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript" src="index.js"></script>
+  </body>
+</html>
